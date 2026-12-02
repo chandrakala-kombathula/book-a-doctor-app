@@ -6,7 +6,7 @@ A modern Full-Stack Doctor Appointment Booking System that enables patients to s
 
 ## 🌐 Live Demo
 
-**Live Application:** https://aura-health-4khk.onrender.com
+**Live Application:** https://book-a-doctor-app.onrender.com
 
 ---
 

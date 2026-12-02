@@ -104,7 +104,9 @@ book-a-doctor-app/
 ## Clone the repository
 
 ```bash
-git clone https://github.com/Somyasri1/book-a-doctor-app.git
+git clone https://github.com/your-username/Book-A-Doctor.git
+
+cd Book-A-Doctor
 ```
 
 Move into the project folder
@@ -162,17 +164,12 @@ http://localhost:3000
 
 ---
 
-# 👩‍💻 Author
-
-**Uppalapati Somya Sri**
-
-B.Tech Computer Science & Engineering
-
-Vishnu Institute of Technology
-
-GitHub: https://github.com/Somyasri1
-
-LinkedIn: https://www.linkedin.com/in/uppalapati-somyasri-3b797831b/
+👥 Team Members
+Kottapalli Sai Aloukika(Team Lead)
+Uppalapati Somyasri
+Konatham Vijaya Bhaskar Reddy
+Kombathula Chandrakala
+Kotapuri Miriam
 
 ---
 
